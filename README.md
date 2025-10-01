@@ -218,7 +218,7 @@
     <tr>
       <td><img src="./public/assets/FeaturedIn/HACKTOBERFEST.jpg" width="200" height="auto" loading="lazy" alt="Hacktoberfest"/></td>
       <td><a href="https://hacktoberfest.com/">Hacktoberfest</a></td>
-      <td>Hacktoberfest is a month-long virtual event that celebrates open-source software and encourages people to contribute to open-source projects</td>
+      <td>Hacktoberfest is a month-long virtual event (October 1-31) that celebrates open-source software and encourages people to contribute to open-source projects. <strong>DevDisplay participates in Hacktoberfest 2025</strong> - contributions made during October 2025 will count toward Hacktoberfest completion. Look for the <code>hacktoberfest</code> topic on the repository to verify participation.</td>
    </tr>
    <tr>
       <td><img src="./public/assets/FeaturedIn/TublianOS.jpg" width="200" height="auto" loading="lazy" alt="tublian"/></td>
